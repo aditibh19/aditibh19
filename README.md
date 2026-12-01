@@ -56,8 +56,17 @@ I'm a final-year B.Tech Information Technology student at **JIIT Noida**, gradua
 
 <p align="center"><strong>Thanks for visiting!</strong></p>
 
-<p align="center">
-  <a href="https://playsnake.org/">
-    <img src="https://img.shields.io/badge/Arcade-Play%20Snake-238636?style=for-the-badge" alt="Play the classic Snake game" />
-  </a>
-</p>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="Snake animation moving through Aditi Bhalla's GitHub contribution grid"
+    src="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake.svg"
+  />
+</picture>
