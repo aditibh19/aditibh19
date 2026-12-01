@@ -57,16 +57,7 @@ I'm a final-year B.Tech Information Technology student at **JIIT Noida**, gradua
 <p align="center"><strong>Thanks for visiting!</strong></p>
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="Snake animation moving through Aditi Bhalla's GitHub contribution grid"
-    src="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake.svg"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake.svg" alt="A snake moving through Aditi Bhalla's GitHub contribution graph" width="100%" />
 </picture>
