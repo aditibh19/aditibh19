@@ -56,7 +56,7 @@ I'm a final-year B.Tech Information Technology student at **JIIT Noida**, gradua
 <p align="center"><strong>Thanks for visiting!</strong></p>
 ## 📈 Contribution Graph
 
-![Aditi Bhalla's GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=aditibh19&theme=github-compact&hide_border=true&hide_title=true&area=true)
+<img src="https://ghchart.rshah.org/238636/aditibh19" alt="Aditi Bhalla's GitHub contribution calendar" width="100%" />
 
 ## 🐍 Contribution Snake
 
