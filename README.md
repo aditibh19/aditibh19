@@ -1,6 +1,5 @@
-<h1 align="center">Hi there 👋, I'm Aditi Bhalla!</h1>
-
-<h3 align="center">Backend Development | Cloud Computing | DevOps</h3>
+<h1 align="center">Hi there 👋, I'm Aditi </h1>
+<h3 align="center">Backend Development | Cloud &amp; DevOps | SQL &amp; Data Analytics</h3>
 
 <img src="https://user-images.githubusercontent.com/80106274/155994781-7c22a80e-99b6-4e2e-a288-a706e1818289.png" alt="Developer tools and programming languages banner" width="100%" />
 
@@ -9,7 +8,7 @@ I'm a final-year B.Tech Information Technology student at **JIIT Noida**, gradua
 - 🚇 During my internship at **Delhi Metro Rail Corporation**, I worked on bank transaction reconciliation. We matched fare collection records with bank entries to identify missing transactions and amount differences.
 - 🛠️ My projects include [Nudge](https://github.com/aditibh19/Nudge), a Telegram assistant for remote PC access, [EV-OptiGrid](https://github.com/aditibh19/ev-optigrid), an EV charging planner, and [Circle](https://github.com/aditibh19/SocialMedia), a real-time social platform.
 - ☁️ I’m an **AWS Certified Cloud Practitioner**, currently learning **Kubernetes and CI/CD**.
-- 🤝 I’m open to internships and graduate roles in **backend development, cloud, and DevOps**.
+- 🤝 I’m open to internships and graduate roles in **product management, business analysis, data analytics, backend development, and cloud & DevOps**.
 - 📫 Reach me at [bhallaaditi19@gmail.com](mailto:bhallaaditi19@gmail.com).
 - 🌐 Explore my work on my [portfolio](https://portfolio-aditi-bhallas-projects.vercel.app/).
 
@@ -55,6 +54,11 @@ I'm a final-year B.Tech Information Technology student at **JIIT Noida**, gradua
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <p align="center"><strong>Thanks for visiting!</strong></p>
+## 📈 Contribution Graph
+
+![Aditi Bhalla's GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=aditibh19&theme=github-compact&hide_border=true&hide_title=true&area=true)
+
+## 🐍 Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake-dark.svg" />
