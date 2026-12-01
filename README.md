@@ -1,150 +1,63 @@
-<div align="center">
+<h1 align="center">Hi there 👋, I'm Aditi Bhalla!</h1>
 
-# Hi 👋, I'm Aditi Bhalla
+<h3 align="center">Backend Development | Cloud Computing | DevOps</h3>
 
-### Backend Engineer • Cloud-Native Enthusiast • DevOps Learner
+<img src="https://user-images.githubusercontent.com/80106274/155994781-7c22a80e-99b6-4e2e-a288-a706e1818289.png" alt="Developer tools and programming languages banner" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Backend+Developer;Cloud-Native+Enthusiast;Docker+%7C+Kubernetes+%7C+Node.js;Building+Scalable+Applications;Always+Learning+Something+New" alt="Typing SVG" />
+I'm a final-year B.Tech Information Technology student at **JIIT Noida**, graduating in **2027**. I build APIs and web applications with Python and Node.js. I enjoy working with Linux, packaging applications with Docker, and learning how to deploy them.
 
-</div>
+- 🚇 During my internship at **Delhi Metro Rail Corporation**, I worked on bank transaction reconciliation. We matched fare collection records with bank entries to identify missing transactions and amount differences.
+- 🛠️ My projects include [Nudge](https://github.com/aditibh19/Nudge), a Telegram assistant for remote PC access, [EV-OptiGrid](https://github.com/aditibh19/ev-optigrid), an EV charging planner, and [Circle](https://github.com/aditibh19/SocialMedia), a real-time social platform.
+- ☁️ I’m an **AWS Certified Cloud Practitioner**, currently learning **Kubernetes and CI/CD**.
+- 🤝 I’m open to internships and graduate roles in **backend development, cloud, and DevOps**.
+- 📫 Reach me at [bhallaaditi19@gmail.com](mailto:bhallaaditi19@gmail.com).
+- 🌐 Explore my work on my [portfolio](https://portfolio-aditi-bhallas-projects.vercel.app/).
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
-# 👩‍💻 About Me
+## 🌐 Connect with me
 
-- 🎓 B.Tech Information Technology Student
-- 💻 Passionate about Backend Development and Cloud Computing
-- 🚀 Building scalable REST APIs and backend systems using Node.js and Express
-- 🐳 Exploring Docker, Kubernetes, AWS, and DevOps practices
-- 🌐 Interested in Distributed Systems, Microservices, and System Design
-- 📚 Continuously improving my Data Structures & Algorithms skills
-- 🤝 Open to collaborating on Backend, Cloud, and Open Source projects
-
----
-# 💼 Looking For
-
-- Backend Development Opportunities
-- Software Engineering Internships / Full-Time Roles
-- Open Source Contributions
-- Cloud & DevOps Projects
-- Backend Collaboration
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts" />
+<p align="left">
+  <a href="https://www.linkedin.com/in/aditi-bhalla-279a6b291">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Aditi Bhalla on LinkedIn" title="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://leetcode.com/u/aditi_bh19/">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aditi_bh19 on LeetCode" title="LeetCode" height="30" width="40" />
+  </a>
+  <a href="https://www.geeksforgeeks.org/user/bhallaajwgo/">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks profile" title="GeeksforGeeks" height="30" width="40" />
+  </a>
+  <a href="https://codeforces.com/profile/aditi1905">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces profile" title="Codeforces" height="30" width="40" />
+  </a>
+  <a href="https://www.codechef.com/users/bhallaaditi19">
+    <img src="https://cdn.simpleicons.org/codechef/9A7057" alt="CodeChef profile" title="CodeChef" height="30" width="40" />
+  </a>
+  <a href="https://www.hackerrank.com/@bhallaaditi19">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank profile" title="HackerRank" height="30" width="40" />
+  </a>
+  <a href="https://www.hackerearth.com/bhallaaditi19">
+    <img src="https://cdn.simpleicons.org/hackerearth/5672C4" alt="HackerEarth profile" title="HackerEarth" height="30" width="40" />
+  </a>
 </p>
 
-### Frontend
+## 💻 Tech Stack
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
-</p>
+| Category | Skills and tools |
+| --- | --- |
+| **Programming Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-B64A28?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-315A78?style=for-the-badge) |
+| **Frontend Development** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) |
+| **Backend Development** | ![Node.js](https://img.shields.io/badge/Node.js-387538?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-007F73?style=for-the-badge&logo=fastapi&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-252525?style=for-the-badge&logo=socketdotio&logoColor=white) |
+| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-26734D?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-075985?style=for-the-badge&logo=sqlite&logoColor=white) |
+| **Cloud & DevOps** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-1769AA?style=for-the-badge&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-155E75?style=for-the-badge&logo=docker&logoColor=white) |
+| **Developer Tools** | ![Git](https://img.shields.io/badge/Git-D6492B?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-C74620?style=for-the-badge&logo=postman&logoColor=white) |
 
-### Backend
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
-</p>
-
-### Cloud & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=postman,vscode,linux" />
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=aditibh19&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditibh19&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-# 🧠 Coding Profiles
+<p align="center"><strong>Thanks for visiting!</strong></p>
 
 <p align="center">
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/bhallaajwgo/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://codeforces.com/profile/aditi1905">
-<img src="https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/users/bhallaaditi19">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/@bhallaaditi19">
-<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerearth.com/bhallaaditi19">
-<img src="https://img.shields.io/badge/HackerEarth-323754?style=for-the-badge"/>
-</a>
-
+  <a href="https://playsnake.org/">
+    <img src="https://img.shields.io/badge/Arcade-Play%20Snake-238636?style=for-the-badge" alt="Play the classic Snake game" />
+  </a>
 </p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="mailto:bhallaaditi19@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="48"/>
-</a>
-
-<a href="https://github.com/aditibh19">
-<img src="https://skillicons.dev/icons?i=github" height="48"/>
-</a>
-
-<a href="https://www.linkedin.com/in/aditi-bhalla-279a6b291">
-<img src="https://skillicons.dev/icons?i=linkedin" height="48"/>
-</a>
-
-<a href="https://portfolio-aditi-bhallas-projects.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-
