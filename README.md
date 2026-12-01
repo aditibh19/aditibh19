@@ -52,13 +52,14 @@ I'm a final-year B.Tech Information Technology student at **JIIT Noida**, gradua
 | **Developer Tools** | ![Git](https://img.shields.io/badge/Git-D6492B?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-C74620?style=for-the-badge&logo=postman&logoColor=white) |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
-
 <p align="center"><strong>Thanks for visiting!</strong></p>
-## 📈 Contribution Graph
+
+<h2>📈 Contribution Graph</h2>
 
 <img src="https://ghchart.rshah.org/238636/aditibh19" alt="Aditi Bhalla's GitHub contribution calendar" width="100%" />
 
-## 🐍 Contribution Snake
+<h2>🐍 Contribution Snake</h2>
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditibh19/aditibh19/output/github-contribution-grid-snake-dark.svg" />
