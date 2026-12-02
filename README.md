@@ -37,13 +37,14 @@ I'm an **AWS Certified Cloud Practitioner** and I'm currently learning Kubernete
 | **Frontend development** | React, HTML5, CSS3 |
 | **Developer tools** | Git, GitHub, Postman |
 
-## 💻 Coding Profiles
-
-| <a href="https://leetcode.com/u/aditi_bh19/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode profile" width="30" height="30" /></a> | <a href="https://www.geeksforgeeks.org/user/bhallaajwgo/"><img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" alt="GeeksforGeeks profile" width="30" height="30" /></a> | <a href="https://codeforces.com/profile/aditi1905"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" alt="Codeforces profile" width="30" height="30" /></a> |
-| :---: | :---: | :---: |
-| [LeetCode](https://leetcode.com/u/aditi_bh19/) | [GeeksforGeeks](https://www.geeksforgeeks.org/user/bhallaajwgo/) | [Codeforces](https://codeforces.com/profile/aditi1905) |
-| <a href="https://www.codechef.com/users/bhallaaditi19"><img src="https://cdn.simpleicons.org/codechef/9A7057" alt="CodeChef profile" width="30" height="30" /></a> | <a href="https://www.hackerrank.com/@bhallaaditi19"><img src="https://cdn.simpleicons.org/hackerrank/00B861" alt="HackerRank profile" width="30" height="30" /></a> | <a href="https://www.hackerearth.com/bhallaaditi19"><img src="https://cdn.simpleicons.org/hackerearth/5672C4" alt="HackerEarth profile" width="30" height="30" /></a> |
-| [CodeChef](https://www.codechef.com/users/bhallaaditi19) | [HackerRank](https://www.hackerrank.com/@bhallaaditi19) | [HackerEarth](https://www.hackerearth.com/bhallaaditi19) |
+<p align="left">
+  <a href="https://leetcode.com/u/aditi_bh19/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" width="30" /></a>&nbsp;&nbsp;
+  <a href="https://www.geeksforgeeks.org/user/bhallaajwgo/"><img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" alt="GeeksforGeeks" width="30" /></a>&nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/aditi1905"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" alt="Codeforces" width="30" /></a>&nbsp;&nbsp;
+  <a href="https://www.codechef.com/users/bhallaaditi19"><img src="https://cdn.simpleicons.org/codechef/9A7057" alt="CodeChef" width="30" /></a>&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/@bhallaaditi19"><img src="https://cdn.simpleicons.org/hackerrank/00B861" alt="HackerRank" width="30" /></a>&nbsp;&nbsp;
+  <a href="https://www.hackerearth.com/bhallaaditi19"><img src="https://cdn.simpleicons.org/hackerearth/5672C4" alt="HackerEarth" width="30" /></a>
+</p>
 
 ## 📈 Contribution Graph
 
