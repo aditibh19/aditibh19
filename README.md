@@ -37,6 +37,8 @@ I'm an **AWS Certified Cloud Practitioner** and I'm currently learning Kubernete
 | **Frontend development** | React, HTML5, CSS3 |
 | **Developer tools** | Git, GitHub, Postman |
 
+## Coding profiles
+
 <p align="left">
   <a href="https://leetcode.com/u/aditi_bh19/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" width="30" /></a>&nbsp;&nbsp;
   <a href="https://www.geeksforgeeks.org/user/bhallaajwgo/"><img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" alt="GeeksforGeeks" width="30" /></a>&nbsp;&nbsp;
