@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Aditi Bhalla</h1>
+<h1 align="center">Hi there 👋, I'm Aditi </h1>
 <h3 align="center">Backend Engineer • Distributed &amp; Scalable Systems • Cloud &amp; DevOps</h3>
 
 <p align="center">
